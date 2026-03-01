@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers de configuration locaux contenant des secrets
+config.py
+ebay_token.json
+tokens.json
+vinted_session.json
+
+# Fichiers de debug
+debug_ebay.html
+ebay_debug.html
+ebay_debug.png
+
+# Logiciels environnements virtuels
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store
